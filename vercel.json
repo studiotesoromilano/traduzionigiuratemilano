@@ -20,6 +20,11 @@
   ],
   "redirects": [
     {
+      "source": "/en/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/",
       "has": [
         {

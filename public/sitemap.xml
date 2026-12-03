@@ -1,5 +1,8 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://traduzionigiuratemilano.com/</loc>
+  </url>
   <url>
     <loc>https://traduzionigiuratemilano.com/asseverazione-tribunale-milano/</loc>
   </url>
@@ -20,9 +23,6 @@
   </url>
   <url>
     <loc>https://traduzionigiuratemilano.com/en/foreign-driving-licences-countries-languages/</loc>
-  </url>
-  <url>
-    <loc>https://traduzionigiuratemilano.com/en/</loc>
   </url>
   <url>
     <loc>https://traduzionigiuratemilano.com/en/pickup/</loc>
@@ -51,10 +51,7 @@
   <url>
     <loc>https://traduzionigiuratemilano.com/guide/traduzione-giurata-apostille/</loc>
   </url>
-  <url>
-    <loc>https://traduzionigiuratemilano.com/</loc>
-  </url>
-  <url>
+  <url><loc>https://traduzionigiuratemilano.com/it/</loc></url><url>
     <loc>https://traduzionigiuratemilano.com/professionisti/</loc>
   </url>
   <url>
