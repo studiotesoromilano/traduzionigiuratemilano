@@ -1,0 +1,67 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "public",
+  "trailingSlash": true,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "traduzionigiuratemilano\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://traduzionigiuratemilano.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "traduzionigiuratemilano\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://traduzionigiuratemilano.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www\\.traduzionigiuratemilano\\.com"
+        }
+      ],
+      "destination": "https://traduzionigiuratemilano.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www\\.traduzionigiuratemilano\\.com"
+        }
+      ],
+      "destination": "https://traduzionigiuratemilano.com/:path*",
+      "permanent": true
+    }
+  ]
+}

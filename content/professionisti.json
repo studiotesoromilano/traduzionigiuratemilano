@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "wenhua-xu",
+    "published": true,
+    "name": "Dott.ssa Wenhua Xu",
+    "initials": "WX",
+    "photo": "",
+    "role": {
+      "it": "Direzione e coordinamento professionale",
+      "en": "Professional direction and coordination",
+      "zh": "工作室负责人｜专业协调"
+    },
+    "languages": {
+      "it": "Cinese ↔ italiano · Inglese ↔ italiano",
+      "en": "Chinese–Italian · English–Italian",
+      "zh": "中文—意大利语｜英语—意大利语"
+    },
+    "qualification": {
+      "it": "PhD in Giurisprudenza, Università degli Studi di Milano · CTU Tribunale di Milano n. 1354 · CCIAA Periti ed Esperti n. 3400",
+      "en": "PhD in Law, University of Milan · Court-appointed expert (CTU), Milan Court no. 1354 · Milan Chamber of Commerce Experts Register no. 3400",
+      "zh": "米兰大学法学博士｜意大利司法部注册 CTU｜米兰法院 CTU 1354｜米兰商会专家名册 3400"
+    },
+    "specialties": {
+      "it": [
+        "Patenti e documenti personali",
+        "Documentazione legale e societaria",
+        "Asseverazioni e assistenza linguistica per atti notarili"
+      ],
+      "en": [
+        "Driving licences and personal documents",
+        "Legal and corporate documentation",
+        "Court swearing and notarial language assistance"
+      ],
+      "zh": [
+        "外国驾照及个人证件",
+        "法律、公司与授权文件",
+        "法院宣誓及公证相关语言服务"
+      ]
+    }
+  }
+]
