@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-07",
-  "html_pages": 55,
-  "indexable_urls": 54,
-  "static_audit": "PASS",
-  "quote_js_syntax": "PASS",
-  "live_deployment": "not tested",
-  "browser_interaction": "not tested",
-  "other_domain_backlinks": "snippet only"
+  "html_pages": 116,
+  "indexable_urls": 114,
+  "blog_topics": 17,
+  "blog_language_pages": 51,
+  "jsonld_blocks_parsed": 149,
+  "rss_items_per_language": 17,
+  "online_deployment_tested": false,
+  "original_social_article_links_verified": false
 }

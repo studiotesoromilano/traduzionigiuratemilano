@@ -1,0 +1,143 @@
+@@ ctrip-patente-cinese | legal
+IT|Traduzione patente Ctrip (小白本): è valida per guidare in Italia?|Come distinguere il libretto commerciale Ctrip da un IDP e da una traduzione ufficiale italiana.
+# Che cosa verificare|Il nome commerciale del documento non determina il suo valore giuridico. Un libretto di traduzione Ctrip o Trip.com non costituisce di per sé un permesso internazionale di guida. Anche una traduzione in più lingue deve soddisfare i requisiti italiani per essere utilizzata come traduzione ufficiale.
+# La regola italiana|L’articolo 135 richiede, per le patenti extra UE/SEE e nei limiti previsti, la patente valida accompagnata da IDP oppure traduzione ufficiale italiana. Il MIT precisa che la traduzione deve essere integrale e certificata conforme all’originale. Una semplice attestazione commerciale non sostituisce tale requisito.
+# Al banco di noleggio|Un documento può essere rifiutato se non soddisfa le condizioni del noleggiatore. Non disponiamo di una comunicazione pubblica che attesti una classificazione uniforme come frode da parte di tutte le compagnie. Prima del viaggio, inviare le immagini di tutte le facciate della patente e chiedere una verifica della procedura di asseverazione, non soltanto dell’accettazione commerciale.
+EN|Ctrip Chinese driving licence translation booklet: is it valid in Italy?|Legal requirements for Ctrip and Trip.com licence translation booklets, IDPs and Italian official translations.
+# Identify the document|A commercial booklet marketed by Ctrip or Trip.com is not by its name an International Driving Permit. A multilingual translation also needs to meet the Italian requirements for an official translation before it can serve that purpose.
+# What Italian law requires|Article 135 permits qualifying non-EU/EEA licence holders to drive with their valid original licence plus an IDP or an official Italian translation. The transport ministry specifies a complete Italian translation certified as matching the foreign text. A commercial certificate alone does not establish that status.
+# At the rental desk|A rental company may decline documentation that fails its requirements. No public evidence establishes a uniform fraud designation across all Italian rental companies. Before travelling, submit all sides of your licence for a review of the appropriate sworn translation procedure, rather than relying solely on a booking platform’s acceptance.
+ZH|携程国际驾照翻译认证件（小白本）在意大利有法律效力吗？|携程小白本、国际驾驶许可证与意大利语官方翻译件的区别及租车风险。
+# 小白本是什么|携程或 Trip.com 的商业驾照翻译本不能仅凭商品名称被认定为国际驾驶许可证。多语言翻译本也需要满足意大利官方翻译的法定条件，才能作为该类文件使用。
+# 意大利法律如何规定|《道路交通法》第135条规定，符合适用条件的非欧盟及非欧洲经济区驾照持有人须携带有效驾照原件及IDP或意大利语官方翻译件。交通部明确要求完整翻译并证明译文与外文原件相符。单纯的商业翻译认证不能自动取得这一法律地位。
+# 租车柜台查验|不符合要求的材料可能被车行拒绝。目前未取得足以证明意大利所有大型车行统一将此类文件认定为欺诈的公开书面证据，因此不作全行业结论。建议出发前提交驾照全部页面，由专业译员确认宣誓翻译程序，而不仅仅询问平台是否能提车。
+@@ libretto-idp | legal
+IT|Libretto di traduzione della patente cinese e IDP: le differenze|Distinguere i libretti commerciali, anche di piattaforme di autonoleggio, dal permesso internazionale.
+# Tre documenti distinti|La patente nazionale attesta l’abilitazione alla guida. L’IDP è un documento internazionale rilasciato secondo il regime applicabile. Una traduzione commerciale rende leggibili alcune informazioni, ma non è automaticamente né un IDP né una traduzione ufficiale.
+# Come controllare|Verificare chi ha emesso il documento, quale testo è stato tradotto, se è integralmente in italiano e quale attestazione di conformità lo accompagna. Il formato a libretto, il timbro o la presenza di più lingue non dimostrano da soli la conformità.
+# Preparazione|Per la guida in Italia controllare l’articolo 135 e conservare la patente originale insieme al documento richiesto. Per un noleggio verificare anche le condizioni contrattuali della filiale.
+EN|Chinese driving licence translation booklet vs International Driving Permit|How to distinguish commercial rental-platform translations from an IDP and official Italian translation.
+# Three different documents|A national licence records driving entitlement. An IDP is issued under the applicable international framework. A commercial booklet may make some details readable, but does not automatically qualify as either an IDP or an official translation.
+# What to inspect|Identify the issuer, the original text, whether all information is translated into Italian and how conformity is certified. A booklet format, stamp or multiple languages alone proves none of these things.
+# Prepare for Italy|Check Article 135 and carry the original licence with the required accompanying document. For car hire, check the rental branch’s separate contractual requirements.
+ZH|租租车及其他平台小白本不等于国际驾照|国际驾照翻译本、IDP和意大利法院宣誓翻译的区别。
+# 三类文件不要混淆|本国驾照证明准驾资格；国际驾驶许可证由符合相关制度的机构签发；商业翻译本则用于呈现驾照信息。携程、租租车等平台的文件不能仅因名称或外观就被认定为IDP或官方翻译。
+# 如何辨别|核实签发主体、翻译依据、是否完整译成意大利语及是否依法证明与原文一致。多语言、盖章或小册子外形本身不能证明法律效力。
+# 出行准备|按照第135条携带有效驾照原件及适用的附随文件，并另行核对具体租车柜台的合同条件。
+@@ noleggio-rifiutato-aeroporto | practice
+IT|Patente cinese e noleggio auto: perché il ritiro in aeroporto può essere rifiutato|Controlli sui documenti prima di ritirare un’auto a Malpensa o Linate.
+# Prima della partenza|Una prenotazione confermata non implica che tutti i documenti del conducente siano stati verificati. Patente, traduzione, età, anzianità di guida e carta di pagamento sono controlli distinti.
+# Se il banco rifiuta il documento|Chiedere quale requisito manca e conservare la motivazione e la prenotazione. Non sostituire la traduzione con un altro documento commerciale senza verificarne la natura. Lo Studio riceve richieste urgenti da viaggiatori con documentazione non adeguata; ogni soluzione dipende dalla disponibilità e dalle regole applicabili.
+# Ridurre il rischio|Far verificare l’intera patente prima del viaggio, predisporre la traduzione ufficiale italiana quando necessaria e concordare il ritiro dell’originale. Per SIXT, l’assistenza alla prenotazione anticipata è riservata ai clienti della traduzione giurata della patente.
+EN|Why a Chinese driving licence may be refused at an Italian airport rental desk|Prepare rental documents before arriving at Malpensa or Linate.
+# Before departure|A confirmed booking does not mean every driver document has been checked. Licence, translation, age, driving experience and payment card are separate conditions.
+# If a document is refused|Ask which requirement is missing and retain the booking and explanation. Do not replace one commercial booklet with another without checking its status. The studio receives urgent requests from travellers whose documentation is inadequate; any solution depends on availability and applicable requirements.
+# Reduce the risk|Have the full licence reviewed, arrange an official Italian translation where required and confirm collection of the original. Advance SIXT booking assistance is reserved for sworn driving licence translation clients.
+ZH|中国驾照在意大利机场租车被拒怎么办？|米兰马尔彭萨、利纳特机场提车前的文件准备和应对指南。
+# 订单确认不代表材料通过审核|驾照、官方翻译、驾驶员年龄和驾龄、付款卡分别是不同的提车条件。国内平台确认订单，不等于意大利柜台已经核查全部材料。
+# 遇到拒绝提车|先询问具体缺少什么文件并保留订单和柜台答复。不要未经核实就换另一种商业翻译本。米兰宝曾接到材料不符合要求的客户紧急求助，是否能及时补办须视专业人员及法院档期而定。
+# 提前降低风险|出发前核查驾照全部页面，按需要办理意大利语官方翻译并约定原件交付。SIXT提前询价及预订协助仅限米兰宝驾照宣誓翻译客户。
+@@ patente-inglese-apostille | legal
+IT|Patente cinese, traduzione inglese notarile e Apostille: basta per l’Italia?|La differenza tra autenticazione di un documento e traduzione ufficiale italiana.
+# L’Apostille ha una funzione precisa|L’Apostille attesta l’autenticità della firma, la qualità del firmatario e, ove previsto, il sigillo di un atto pubblico. Non certifica la correttezza della traduzione né trasforma un testo inglese in una traduzione italiana.
+# La lingua richiesta|L’articolo 135 e le indicazioni MIT fanno riferimento alla traduzione ufficiale in italiano. Una traduzione inglese notarile con Apostille non soddisfa da sola questo requisito. La Convenzione Apostille è entrata in vigore per la Cina il 7 novembre 2023.
+# Evitare spese ripetute|Prima di ordinare una seconda traduzione, mostrare il documento originale e le attestazioni già ottenute. Per la patente cinese, lo Studio verifica la possibilità di una traduzione integrale direttamente dal cinese all’italiano.
+EN|Chinese driving licence with English notarisation and Apostille: enough for Italy?|Why document authentication is not the same as an official Italian translation.
+# What an Apostille does|An Apostille authenticates the signature, capacity of the signer and applicable seal of a public document. It does not certify translation accuracy or turn English text into Italian.
+# Required language|Article 135 and the Italian transport ministry refer to an official Italian translation. An English notarised translation with an Apostille does not alone meet that requirement. The Apostille Convention entered into force for China on 7 November 2023.
+# Avoid paying twice|Show your original licence and existing certificates before ordering another service. The studio can review whether a complete direct Chinese-to-Italian sworn translation is appropriate.
+ZH|中国驾照英文公证加海牙认证，在意大利能用吗？|海牙认证不等于意大利语官方翻译，避免重复办理。
+# 海牙认证的作用|Apostille用于证明公文书签名、签署人身份及适用的印章真实性，不认证译文内容正确，也不会把英文译文变成意大利语译文。中国自2023年11月7日起适用海牙认证公约。
+# 意大利要求的是哪种语言|第135条及意大利交通部说明均要求意大利语官方翻译。仅有英文公证及海牙认证不能满足这一翻译要求。
+# 避免重复花费|如果已经办了英文公证或其他翻译，先提供原始驾照及已有材料核查。米兰宝可根据原件核实直接中译意完整宣誓翻译的办理方式。
+@@ patente-traduzione-indiretta | legal
+IT|Patente cinese tradotta dall’inglese all’italiano: quali rischi?|Perché una traduzione indiretta deve essere valutata rispetto al documento originale.
+# Il testo di partenza conta|Il MIT definisce ufficiale la traduzione integrale italiana certificata conforme al testo straniero della patente. Una traduzione di una versione inglese abbreviata non dimostra necessariamente la conformità alla patente cinese originale.
+# Asseverazione e responsabilità|Il giuramento riguarda il lavoro effettivamente svolto. Non può essere presentato come certificazione di un confronto con il cinese se quel confronto non è stato eseguito. Le regole del Tribunale di Milano distinguono inoltre le procedure fra lingue straniere.
+# Una verifica professionale|Consegnare tutte le facciate originali e controllare che dati, categorie, date, annotazioni e condizioni siano riportati. Lo Studio privilegia la traduzione integrale diretta cinese-italiano per la patente cinese.
+EN|Chinese driving licence translated from English into Italian: what to check|Why an indirect translation must be evaluated against the actual licence.
+# The source matters|The Italian transport ministry requires a complete Italian translation certified as conforming to the foreign licence. Translating an abbreviated English version does not necessarily establish conformity with the Chinese original.
+# Sworn translation and responsibility|The oath relates to the work actually performed. A translator should not represent that a Chinese original was checked if it was not. Milan Court also distinguishes procedures involving two foreign languages.
+# Professional review|Provide every original side and check that names, categories, dates, annotations and conditions appear. The studio prioritises complete direct Chinese-to-Italian translation of Chinese licences.
+ZH|中国驾照先译英文再做意大利语宣誓翻译，为什么有风险？|核查译文与驾照中文原件是否完整一致。
+# 翻译依据是原件|意大利交通部要求完整意大利语译文并证明与驾照外文原件相符。仅以删减过的英文版本为依据，无法当然证明与中文驾照原件一致。
+# 宣誓涉及译员责任|宣誓应如实对应译员实际完成的工作。如果未核对中文原件，不应宣称已经完成该项核对。米兰法院也对两种外语间的宣誓程序有专门说明。
+# 如何核查|提交驾照全部页面，检查姓名、准驾车型、日期、附注及其他信息是否完整。米兰宝对中国驾照优先采用直接中文至意大利语的完整翻译。
+@@ ritiro-auto-guida-legale | legal
+IT|Ritirare un’auto non significa essere autorizzati a guidare in Italia|Distinguere l’accettazione del noleggio dai requisiti del Codice della Strada.
+# Due verifiche diverse|Il contratto di noleggio disciplina l’accesso al veicolo. Il Codice della Strada disciplina il diritto di condurlo. Un controllo favorevole al banco non sostituisce i requisiti previsti dall’articolo 135.
+# Controllo durante il viaggio|Per le patenti extra UE/SEE occorre verificare validità, categoria e durata della residenza italiana, oltre all’IDP o alla traduzione ufficiale italiana richiesta. Conservare la documentazione insieme alla patente originale.
+# Assicurazione|In caso di incidente, le conseguenze dipendono dalla legge e dal contratto assicurativo concreto. Non presumere che il ritiro del veicolo garantisca automaticamente la copertura di qualsiasi evento.
+EN|Collecting a rental car does not establish legal entitlement to drive in Italy|Rental approval and Article 135 of the Italian Highway Code are separate checks.
+# Two separate checks|The rental contract governs access to the car. Road traffic law governs entitlement to drive. Acceptance at a desk does not replace statutory requirements under Article 135.
+# During the trip|For non-EU/EEA licences, verify validity, category and the Italian residence limit, as well as the required IDP or official Italian translation. Keep these documents with the original licence.
+# Insurance|Accident consequences depend on the law and the actual insurance contract. Vehicle collection does not automatically guarantee coverage for every event.
+ZH|成功提车不等于可以在意大利合法上路|租车合同、交警路检与第135条是不同的审查层面。
+# 两种不同的审核|租车合同决定能否取得车辆，道路交通法决定能否合法驾驶。车行同意交车不能替代第135条的法定要求。
+# 旅途中需要携带什么|非欧盟及非欧洲经济区驾照须核对有效期、准驾车型、意大利居民身份取得时间，以及适用的IDP或意大利语官方翻译。文件应与驾照原件一同携带。
+# 事故与保险|事故后的保险责任需要结合适用法律和具体合同判断。成功提车不等于所有事故都能自动获得理赔。
+@@ incidente-venezia-patente | practice
+IT|Incidente stradale a Venezia con patente cinese: documenti da preparare|Indicazioni pratiche per i controlli documentali dopo un incidente in Italia.
+# Un’esperienza da cui imparare|Le precedenti bozze divulgative dello Studio descrivono un controllo documentale dopo un incidente a Venezia. Il caso non viene qui presentato come provvedimento ufficiale o precedente giudiziario; il punto pratico è portare documenti completi e leggibili.
+# In caso di incidente|Mettere al sicuro le persone e chiamare il 112 se necessario. Seguire le istruzioni delle autorità e del noleggiatore, conservare i documenti di identificazione, patente originale, traduzione ufficiale o IDP applicabile, contratto e informazioni assicurative.
+# Prima di viaggiare|Verificare le condizioni di guida e di noleggio prima della partenza. Non attendere un controllo o un incidente per scoprire che il documento manca.
+EN|A road accident in Venice with a Chinese driving licence: document checklist|Practical preparation for document checks following an accident in Italy.
+# A practical lesson|Earlier studio educational drafts describe a document check following an accident in Venice. This is not presented as an official ruling or judicial precedent; the practical lesson is to carry complete, readable documents.
+# After an accident|Prioritise personal safety and call 112 when necessary. Follow the authorities’ and rental company’s instructions. Retain identification, original licence, applicable official translation or IDP, rental agreement and insurance details.
+# Before travel|Verify driving and rental requirements before departure. Do not wait for an accident or police check to discover that a document is missing.
+ZH|威尼斯交通事故后的中国驾照查验：出行文件准备指南|结合米兰宝此前科普中的事故场景，了解意大利事故后可能涉及的材料。
+# 从实务场景看文件准备|工作室此前的科普草稿提到威尼斯事故后的驾照文件查验。这里不将其作为官方认定或司法判例，也不公开个人资料；重点是应提前准备完整、可供核查的文件。
+# 发生事故后|优先确保人员安全，必要时拨打112。遵循警方及租车公司指示，保留身份证明、驾照原件、适用的意大利语官方翻译或IDP、租车合同和保险资料。
+# 不要等到事故后再补文件|出发前分别核查驾驶及租车要求，不要在事故或路检时才发现所需文件缺失。
+@@ come-asseverare-patente | legal
+IT|Come funziona la traduzione giurata della patente cinese al Tribunale di Milano|Traduzione integrale cinese-italiano, giuramento e consegna dell’originale.
+# Preparazione|Per valutare la pratica lo Studio richiede immagini leggibili di tutte le facciate della patente, conformi all’originale. Il traduttore deve riportare integralmente le informazioni rilevanti e verificare la terminologia.
+# Asseverazione|La traduzione, il documento di partenza e il verbale di giuramento vengono predisposti secondo le istruzioni del Tribunale. Eventuali marche da bollo e appuntamenti sono verificati per la pratica specifica.
+# Consegna|Il cliente riceve il fascicolo originale secondo le modalità concordate. Il ritiro in città o aeroporto deve essere organizzato in anticipo; l’asseverazione non sostituisce la patente originale né gli altri requisiti di guida.
+EN|How a Chinese driving licence sworn translation works at Milan Court|Complete Chinese-to-Italian translation, oath and original document collection.
+# Preparation|The studio requests clear images of every side matching the original licence. The translator renders all relevant information and checks legal and technical terminology.
+# Swearing the translation|The translation, source document and oath record are assembled according to court instructions. Stamp duty and appointment requirements are checked for the specific assignment.
+# Collection|The customer receives the original bound file through the agreed method. City or airport collection requires advance arrangement; the sworn translation does not replace the original licence or other driving requirements.
+ZH|米兰法院中国驾照宣誓翻译原件是如何完成的？|从完整中译意翻译、法院宣誓到原件装订和交付。
+# 原件资料核查|工作室需要与原件一致的清晰驾照全部页面。译员完整翻译相关信息，并核对法律术语及驾照类别。
+# 法院宣誓|按米兰法院要求准备源文件、完整译文及宣誓记录，结合具体业务核对印花税和预约安排。
+# 原件交付|根据预约交付整套宣誓翻译原件，可提前协调市区或机场取件。宣誓翻译件须配合有效驾照原件使用，不能替代驾照本身。
+@@ precetti-palazzo-giustizia | culture
+IT|I tre precetti del diritto sul Palazzo di Giustizia di Milano|Honeste vivere, alterum non laedere, suum cuique tribuere: diritto e responsabilità professionale.
+# La facciata del Palazzo|La Corte d’Appello di Milano descrive l’iscrizione latina sulla facciata principale: honeste vivere, alterum non laedere, suum cuique tribuere. Sono tre precetti della tradizione giuridica romana.
+# Il significato|Vivere onestamente, non ledere gli altri e attribuire a ciascuno il suo. In una traduzione giuridica, questi principi invitano a rappresentare fedelmente ciò che il documento dice e a non attribuirgli effetti che non possiede.
+# La pratica professionale|La trasparenza sulla lingua di partenza, sui limiti dell’incarico e sulle procedure di asseverazione permette al cliente di prendere decisioni informate. Il valore della competenza professionale risiede anche in questo lavoro di verifica.
+EN|Three Latin legal maxims on Milan’s Palace of Justice|Honeste vivere, alterum non laedere and suum cuique tribuere in legal language practice.
+# The inscription|Milan’s Court of Appeal describes the Latin inscription on the main facade: honeste vivere, alterum non laedere, suum cuique tribuere. These are three precepts from the Roman legal tradition.
+# Their meaning|Live honestly, harm no one and give each their due. For legal translation, they offer a reminder to represent the document faithfully rather than attributing effects to it that it does not have.
+# Professional practice|Transparency about the source language, scope of work and sworn translation procedure enables informed decisions. Careful verification is part of the value of professional expertise.
+ZH|米兰法院建筑上的三句拉丁法律格言|诚实生活、勿害他人、各得其所：从法律格言看专业翻译责任。
+# 米兰法院外墙|米兰上诉法院官网介绍了司法宫正面的拉丁文格言：Honeste vivere、Alterum non laedere、Suum cuique tribuere，源自罗马法传统。
+# 三句话的含义|诚实生活、勿害他人、各得其所。联系法律翻译实践，就是忠实表达原文，不赋予文件本身并不具有的法律效果。
+# 专业的价值|如实说明源语言、委托范围及宣誓办理程序，帮助客户做出知情选择。认真核查原文和实际用途也是专业服务价值的一部分。
+@@ traduzioni-urgenti-festivita | practice
+IT|Traduzioni giurate urgenti a Milano durante Natale e Capodanno|Come pianificare le traduzioni giurate prima delle festività italiane.
+# Tempi reali|Durante le festività, appuntamenti del Tribunale, disponibilità dei professionisti e orari di consegna possono ridurre le possibilità di evasione urgente. Un volo imminente non rende automaticamente disponibile un appuntamento.
+# Organizzazione dello Studio|Per dicembre e gennaio lo Studio raccomanda di prenotare con almeno 14 giorni lavorativi di anticipo. Le richieste urgenti vengono esaminate individualmente; una consegna entro 24 ore è possibile solo se la disponibilità e la procedura lo consentono.
+# Informazioni da inviare|Trasmettere le scansioni complete, la data di utilizzo e il luogo di ritiro desiderato. Attendere la conferma prima di fare affidamento su una consegna urgente.
+EN|Urgent sworn translations in Milan during Christmas and New Year|Plan sworn translations around Italian holiday schedules.
+# Actual timing|Court appointments, professional availability and collection hours may limit urgent processing during holidays. An imminent flight does not create an appointment automatically.
+# Studio scheduling|For December and January the studio recommends booking at least 14 working days in advance. Urgent requests are assessed individually; 24-hour completion is possible only when the necessary availability and procedure permit it.
+# What to send|Send complete scans, the date the document is needed and the preferred collection point. Wait for confirmation before relying on urgent delivery.
+ZH|意大利圣诞新年期间紧急宣誓翻译：请提前预约|米兰法院档期与假期取件安排，建议至少提前14个工作日。
+# 假期加急并非随时可行|意大利节假日期间，法院预约、专业译员档期和取件点营业时间都可能影响出件。临近航班并不意味着一定有可用档期。
+# 米兰宝预约建议|12月至1月建议至少提前14个工作日预约。紧急申请逐单确认，24小时内出件仅在法院程序和工作室档期允许时可安排。
+# 提前提供资料|发送完整扫描件、使用日期及希望的取件地点，取得确认后再依赖该项交付安排。
+@@ ritiro-patente-aeroporto | practice
+IT|Traduzione giurata patente con ritiro in aeroporto: Milano Malpensa e Linate|Organizzare la consegna dell’originale prima di partire per l’Italia.
+# Atterrare con i documenti pronti|Chi arriva in Italia per ritirare un’auto può organizzare in anticipo la traduzione ufficiale e la consegna del fascicolo. Il servizio non è limitato ai clienti con patente cinese: occorre verificare la lingua e il Paese di emissione.
+# Punti di ritiro|Lo Studio organizza, previo accordo, il ritiro a Milano Malpensa T1, Linate e in altri punti disponibili, compreso il centro di Milano. Terminal, orari e istruzioni vengono confermati per ogni ordine.
+# Prenotazione SIXT|I clienti della traduzione giurata della patente possono chiedere assistenza online per preventivi e prenotazioni anticipate presso SIXT a Milano, con eventuali tariffe riservate. È un vantaggio esclusivo, non un servizio pubblico di autonoleggio.
+EN|Airport collection of sworn driving licence translations in Milan|Arrange original document pickup at Malpensa or Linate before arriving in Italy.
+# Arrive prepared|Travellers collecting a rental car can arrange an official translation and delivery of the original file in advance. The service is not limited to Chinese licences; language and issuing jurisdiction must be checked.
+# Collection locations|Subject to prior arrangement, the studio organises collection at Milan Malpensa T1, Linate and other available points, including central Milan. Terminal, hours and instructions are confirmed individually.
+# SIXT booking assistance|Sworn driving licence translation clients may request online assistance with advance quotations and bookings at Milan SIXT locations, with preferential rates when available. It is an exclusive benefit, not a public car rental service.
+ZH|米兰机场落地即自驾：驾照宣誓翻译原件取件攻略|马尔彭萨T1、利纳特机场及米兰市区原件交付，提前预约。
+# 落地前准备好材料|计划抵达意大利后租车的客户，可以提前办理适用的官方翻译并协调原件交付。服务不限中国驾照，需根据签发地及语言确认。
+# 取件安排|米兰宝可提前协调马尔彭萨机场T1、利纳特机场及米兰市区等可用取件点。具体航站楼、营业时间及取件指引逐单确认。
+# SIXT客户福利|仅限米兰宝驾照宣誓翻译客户，可申请米兰SIXT柜台提前询价及线上预订协助，内部优惠以实际报价为准，不对普通公众开放。

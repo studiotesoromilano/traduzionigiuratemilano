@@ -1,0 +1,161 @@
+[
+  {
+    "slug": "traduzioni-giurate-inglese",
+    "sources": [
+      [
+        "https://tribunale-milano.giustizia.it/it/traduzioni_e_perizie.page",
+        "Tribunale di Milano"
+      ]
+    ],
+    "related": [
+      {
+        "it": "/it/traduzione-giurata-cinese/",
+        "en": "/en/sworn-chinese-translation-milan/",
+        "zh": "/zh/zhong-yi-ying-xuanshi-fanyi/"
+      },
+      {
+        "it": "/it/interprete-legale-cinese-milano/",
+        "en": "/en/legal-interpreter-milan/",
+        "zh": "/zh/falv-gongzheng-kouyi/"
+      },
+      {
+        "it": "/it/apostille-milano/",
+        "en": "/en/apostille-services-milan/",
+        "zh": "/zh/apostille-italy/"
+      }
+    ],
+    "translations": {
+      "it": {
+        "title": "Traduzioni giurate inglese–italiano e italiano–inglese a Milano",
+        "description": "Traduzione asseverata inglese italiano per documenti legali, certificati e contratti. CTU Milano 1354.",
+        "sections": [
+          [
+            "Documenti in inglese per l’Italia",
+            "Valutiamo certificati anagrafici, titoli di studio, contratti, documenti societari e patenti in inglese. La traduzione italiana deve rispettare il testo completo e le richieste del destinatario."
+          ],
+          [
+            "Documenti italiani per l’estero",
+            "Per atti italiani da presentare a enti anglofoni, verifichiamo la traduzione richiesta e l’eventuale Apostille."
+          ],
+          [
+            "Qualifiche",
+            "La responsabile è iscritta all’Albo CTU del Tribunale di Milano n. 1354 per inglese–italiano e cinese–italiano."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Sworn English–Italian translations in Milan",
+        "description": "English to Italian and Italian to English sworn translations for legal documents, certificates and contracts.",
+        "sections": [
+          [
+            "English documents for Italy",
+            "We assess civil certificates, qualifications, contracts, corporate records and driving licences. The Italian translation must follow the full source and recipient requirements."
+          ],
+          [
+            "Italian documents for use abroad",
+            "For Italian records submitted to English-speaking institutions, we assess translation and any Apostille requirements."
+          ],
+          [
+            "Professional credentials",
+            "The practice is led by a professional registered with Milan Court CTU No. 1354 for English–Italian and Chinese–Italian."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "米兰英意双向宣誓翻译",
+        "description": "英语意大利语法律文件、证书及合同宣誓翻译。米兰法院CTU 1354。",
+        "sections": [
+          [
+            "英语文件赴意大利使用",
+            "办理前评估个人证明、学历、合同、企业文件及驾照的完整翻译和接收机关要求。"
+          ],
+          [
+            "意大利文件赴英语国家使用",
+            "根据接收机关要求评估英文翻译及海牙认证程序。"
+          ],
+          [
+            "专业资质",
+            "负责人为米兰法院CTU 1354号，登记语对包括英意和中意。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "traduzioni-cinese-inglese",
+    "sources": [
+      [
+        "https://tribunale-milano.giustizia.it/it/traduzioni_e_perizie.page",
+        "Tribunale di Milano"
+      ]
+    ],
+    "related": [
+      {
+        "it": "/it/traduzione-giurata-cinese/",
+        "en": "/en/sworn-chinese-translation-milan/",
+        "zh": "/zh/zhong-yi-ying-xuanshi-fanyi/"
+      },
+      {
+        "it": "/it/apostille-milano/",
+        "en": "/en/apostille-services-milan/",
+        "zh": "/zh/apostille-italy/"
+      }
+    ],
+    "translations": {
+      "it": {
+        "title": "Traduzione giurata cinese–inglese e inglese–cinese a Milano",
+        "description": "Procedura di asseverazione tra cinese e inglese mediante la lingua italiana.",
+        "sections": [
+          [
+            "Due traduzioni e due giuramenti",
+            "Le istruzioni del Tribunale di Milano prevedono il passaggio attraverso l’italiano per traduzioni tra lingue straniere. L’atto comprende originale, traduzione italiana e verbale, poi traduzione nella seconda lingua e relativo verbale."
+          ],
+          [
+            "Destinazione del documento",
+            "Prima di procedere occorre verificare se l’ente destinatario accetta questa procedura o richiede una certificazione diversa."
+          ],
+          [
+            "Combinazioni registrate",
+            "Le combinazioni CTU della responsabile sono cinese–italiano e inglese–italiano; non una separata iscrizione cinese–inglese."
+          ]
+        ]
+      },
+      "en": {
+        "title": "Chinese–English sworn translation in Milan: the Italian intermediate procedure",
+        "description": "Chinese to English and English to Chinese translations sworn via Italian under Milan Court procedures.",
+        "sections": [
+          [
+            "Two translations and two oaths",
+            "Milan Court instructions require Italian as an intermediate language for translations between foreign languages: source, Italian translation and oath, then translation into the second language and its oath."
+          ],
+          [
+            "Recipient requirements",
+            "Check that the receiving authority accepts this procedure or whether another form of certification is needed."
+          ],
+          [
+            "Registered pairs",
+            "The practice leader’s CTU registration covers Chinese–Italian and English–Italian, not a separate Chinese–English registration."
+          ]
+        ]
+      },
+      "zh": {
+        "title": "米兰中英双向宣誓翻译：意大利语中转程序",
+        "description": "中文英文双向宣誓翻译及米兰法院规定的意大利语中转程序。",
+        "sections": [
+          [
+            "两份译文及两次宣誓",
+            "米兰法院规定两种外语之间的宣誓翻译需要经过意大利语中转：原文、意大利语译文及宣誓记录，再附第二种语言的译文与宣誓记录。"
+          ],
+          [
+            "接收机关要求",
+            "办理前核实目标机关是否接受该程序，或需要其他认证形式。"
+          ],
+          [
+            "登记语对",
+            "负责人CTU登记为中意及英意语对，并非独立中英登记。"
+          ]
+        ]
+      }
+    }
+  }
+]

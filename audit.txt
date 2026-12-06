@@ -1,1 +1,1 @@
-PASS: 55 HTML pages, 54 indexable sitemap URLs, canonical/hreflang/internal links, robots and deployment config
+PASS: 115 HTML pages, 114 indexable sitemap URLs, canonical/hreflang/internal links, robots and deployment config
