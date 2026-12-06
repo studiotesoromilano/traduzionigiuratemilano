@@ -53,3 +53,78 @@
 #international-clients,#faqs,#guidance{scroll-margin-top:135px}
 @media(max-width:980px){.audience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:570px){.audience-grid{grid-template-columns:1fr}.audience-card{min-height:0}}
+
+
+/* Accessible English quote dialog – independently of browser mailto configuration */
+body.quote-open{overflow:hidden}
+dialog.quote-dialog{position:fixed;inset:0;margin:auto;width:min(760px,calc(100vw - 24px));max-height:min(92dvh,900px);padding:0;border:1px solid #d5e5dc;border-radius:22px;background:#fff;color:var(--ink);box-shadow:0 25px 85px #071d2280;overflow-y:auto;z-index:500}
+dialog.quote-dialog::backdrop{background:rgba(13,37,42,.7);backdrop-filter:blur(3px)}
+.quote-dialog-inner{padding:clamp(20px,3vw,34px)}
+.quote-header{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;margin-bottom:18px}
+.quote-header h2{font-family:Manrope,system-ui,sans-serif;font-size:clamp(27px,4vw,36px);line-height:1.15;letter-spacing:-.7px;margin:6px 0 8px}
+.quote-header p{margin:0;color:var(--muted);max-width:570px;line-height:1.5;font-size:14px}
+.quote-close{background:#eef4f0;border:1px solid #d3e2d9;border-radius:100%;font-size:30px;line-height:32px;min-width:40px;height:40px;cursor:pointer;color:#285d57}
+.quote-close:hover{background:#dcece3}
+.quote-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 15px}
+.quote-fields label,.quote-full{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:750;color:#234e4b}
+.quote-fields input,.quote-fields select,.quote-full textarea,.quote-manual textarea{width:100%;border:1px solid #b9d1c7;border-radius:10px;background:#fff;padding:11px 12px;color:#192f31;font:inherit;font-weight:450;line-height:1.4;min-height:44px}
+.quote-fields select{appearance:auto}
+.quote-full{margin-top:13px}
+.quote-full textarea{resize:vertical;min-height:87px}
+.quote-fields input:focus,.quote-fields select:focus,.quote-full textarea:focus,.quote-manual textarea:focus{outline:2px solid #107c70;outline-offset:1px}
+.quote-required{color:#bb472a}.quote-optional{color:#718383;font-weight:450}
+.quote-disclaimer{margin-top:13px;font-size:12px;color:#5d7370;background:#f1f7f3;border-left:3px solid #87b6a5;padding:10px 12px;line-height:1.5}
+.quote-actions{margin-top:18px;display:flex;flex-wrap:wrap;gap:11px}
+.quote-actions button{border:0;cursor:pointer;min-height:44px}
+.quote-actions .quote-secondary{background:#eef5f1;color:#144d46;border:1px solid #aecdc0}
+.quote-actions .quote-secondary:hover{background:#dceee5}
+.quote-status{font-size:13px;font-weight:600;color:#175e55;line-height:1.5;margin-top:12px;min-height:1px}
+.quote-manual{margin-top:12px}
+.quote-manual[hidden]{display:none}
+.quote-manual label{font-size:12px;font-weight:750;color:#244e4a}
+.quote-manual textarea{font-size:12px;white-space:pre-wrap;min-height:100px;margin-top:5px}
+.quote-contact{font-size:12px;display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin-top:14px;color:#49615d;overflow-wrap:anywhere}
+.quote-contact a{color:#0d6258;text-decoration:underline;font-weight:750}
+.quote-link-button{border:0;background:transparent;text-decoration:underline;color:#0d6258;cursor:pointer;padding:4px 2px;font:inherit}
+.quote-fallback-open{display:block}
+@media (max-width:1050px){.nav-btn[data-quote-trigger]{display:inline-flex!important}}
+@media (max-width:700px){.quote-fields{grid-template-columns:1fr}.quote-dialog-inner{padding:18px}.quote-actions{flex-direction:column}.quote-actions .btn{width:100%}.nav-btn[data-quote-trigger]{padding:9px 11px;font-size:11px}.nav .brand{min-width:175px}.nav .menu{order:3}}
+@media (max-width:420px){.nav-btn[data-quote-trigger]{order:2}.nav .lang{order:2;padding-left:4px}.nav .brand{min-width:155px}.nav .menu{order:3}}
+
+/* Enquiry usability refinements; keyboard, touch and no-JS contact fallback. */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #c08035!important;outline-offset:3px}
+.quote-inline{max-width:890px;background:#fff;border:1px solid #d5e5dc;border-radius:22px;padding:clamp(20px,3vw,34px);box-shadow:0 12px 30px #173a3410}
+.quote-inline .quote-header{display:block}.quote-inline .quote-header h2{margin-bottom:8px}
+.quote-inline .quote-disclaimer{margin-bottom:9px}
+.quote-direct-contact{background:#e8f4ee;padding:18px;border-radius:14px;margin:17px 0;overflow-wrap:anywhere}
+.quote-direct-contact a{text-decoration:underline;color:#0b5b54;font-weight:700}
+.quote-dialog{overscroll-behavior:contain}
+.quote-dialog[open]{display:block}
+.section .seo-intent-links a,.seo-intent-links a{color:#0d6258;text-decoration:underline;text-underline-offset:3px}
+.seo-journey-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.seo-journey-card{border:1px solid #dae7df;border-radius:18px;background:#fff;padding:22px}
+.seo-journey-card h3{margin:0 0 10px;font:700 19px/1.35 Manrope,sans-serif}
+.seo-journey-card p{margin:0 0 12px;font-size:14px}
+.seo-journey-card a{color:#0a665c;text-decoration:underline;text-underline-offset:3px;font-weight:750}
+.article-list{padding-left:22px;color:#425d60;line-height:1.75}
+.article-list li{margin:8px 0}
+.en-guide-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.en-guide-list a{background:#fff;border:1px solid var(--edge);border-radius:16px;padding:20px;display:block}
+.en-guide-list a:hover{border-color:#559387;box-shadow:0 8px 24px #173a3414}
+.en-guide-list strong{display:block;color:#115b5a;margin-bottom:5px}
+.en-guide-list span{font-size:13px;color:var(--muted);line-height:1.5}
+@media(max-width:720px){.seo-journey-grid,.en-guide-list{grid-template-columns:1fr}.quote-dialog{width:calc(100vw - 12px);max-height:96dvh;border-radius:14px}.quote-inline{padding:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.service-card,.btn{transition:none!important}}
+
+/* Prevent navigation from being compressed into a few pixels on small screens. */
+@media (max-width:840px){
+ .nav{display:flex;flex-wrap:wrap;justify-content:space-between}
+ .nav .menu{order:6;flex:0 0 100%;width:100%;min-width:0;max-width:100%;overflow-x:auto;overflow-y:hidden;gap:18px;padding:8px 0 12px;scrollbar-width:thin}
+ .nav .menu a{flex:0 0 auto;white-space:nowrap;min-height:32px;display:inline-flex;align-items:center}
+ .nav .brand{flex:1 1 152px;min-width:152px}
+ .nav .lang{flex:0 0 auto}
+ .nav .nav-btn[data-quote-trigger]{flex:0 0 auto}
+}
+@media (max-width:380px){.nav .brand{flex:1 1 138px;min-width:130px}.nav-btn[data-quote-trigger]{font-size:10px;padding:8px 9px}}
+/* Four-column specialist footer, responsive at narrower widths. */
+@media(min-width:1050px){.footer-grid{grid-template-columns:1.55fr 1fr 1fr 1.3fr}}
